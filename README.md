@@ -1,6 +1,6 @@
 # AI 工具知识库
 
-> 持续追踪 AI 编程、Agent 和模型的最新发展
+> 这个仓库回答：现在该用哪个 AI 工具、哪个模型，人和多个 AI 怎么分工。
 
 ## 📚 目录结构
 
@@ -10,6 +10,8 @@
 | [ai-coding-methods](./ai-coding-methods/) | AI 编程方法论 |
 | [ai-news](./ai-news/) | AI 行业资讯 |
 | [model-benchmarks](./model-benchmarks/) | 模型评测排行 |
+| [multi-agent-collaboration](./multi-agent-collaboration/) | 人和多个 AI 怎么分工：2026-03 的完整调研 |
+| [archive](./archive/) | 过时但值得留底的做法 |
 
 ## 🔧 工具
 
@@ -27,8 +29,8 @@
 - [AI SDK/框架深度分析](./ai-coding-methods/ai-sdk-framework-deep-dive.md)
 
 ### 模型评测
-- [大模型综合榜](./model-benchmarks/llm-leaderboard.md)
-- [代码能力榜](./model-benchmarks/code-capability.md)
+- [模型评测汇总](./model-benchmarks/README.md)
+- [大模型综合分析](./model-benchmarks/llm-comprehensive-analysis.md)
 
 ---
 *持续更新中*
