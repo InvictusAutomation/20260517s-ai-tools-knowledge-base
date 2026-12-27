@@ -1,0 +1,285 @@
+{
+ "checked": "2026-12-28",
+ "tools": {
+  "earendil-works/pi": {
+   "repo": "earendil-works/pi",
+   "pushed": "2026-12-26",
+   "archived": false,
+   "stars": 129959,
+   "licence": "MIT"
+  },
+  "aaif-goose/goose": {
+   "repo": "aaif-goose/goose",
+   "pushed": "2026-12-25",
+   "archived": false,
+   "stars": 58275,
+   "licence": "Apache-2.0"
+  },
+  "can1357/oh-my-pi": {
+   "repo": "can1357/oh-my-pi",
+   "pushed": "2026-12-27",
+   "archived": false,
+   "stars": 42072,
+   "licence": "MIT"
+  },
+  "MoonshotAI/kimi-code": {
+   "repo": "MoonshotAI/kimi-code",
+   "pushed": "2026-12-27",
+   "archived": false,
+   "stars": 8503,
+   "licence": "MIT"
+  },
+  "codewhale-hq/Codewhale": {
+   "repo": "codewhale-hq/Codewhale",
+   "pushed": "2026-12-27",
+   "archived": false,
+   "stars": 41313,
+   "licence": "MIT"
+  },
+  "stablyai/orca": {
+   "repo": "stablyai/orca",
+   "pushed": "2026-12-27",
+   "archived": false,
+   "stars": 216626,
+   "licence": "MIT"
+  },
+  "herdrdev/herdr": {
+   "repo": "herdrdev/herdr",
+   "pushed": "2026-12-05",
+   "archived": false,
+   "stars": 56609,
+   "licence": "Apache-2.0"
+  },
+  "max-sixty/worktrunk": {
+   "repo": "max-sixty/worktrunk",
+   "pushed": "2026-12-27",
+   "archived": false,
+   "stars": 13161,
+   "licence": "Apache-2.0"
+  },
+  "mattpocock/sandcastle": {
+   "repo": "mattpocock/sandcastle",
+   "pushed": "2026-12-27",
+   "archived": false,
+   "stars": 9662,
+   "licence": "MIT"
+  },
+  "unclebob/swarm-forge": {
+   "repo": "unclebob/swarm-forge",
+   "pushed": "2026-09-07",
+   "archived": false,
+   "stars": 4139,
+   "licence": ""
+  },
+  "bytedance/deer-flow": {
+   "repo": "bytedance/deer-flow",
+   "pushed": "2026-12-27",
+   "archived": false,
+   "stars": 86832,
+   "licence": "MIT"
+  },
+  "topoteretes/cognee": {
+   "repo": "topoteretes/cognee",
+   "pushed": "2026-12-27",
+   "archived": false,
+   "stars": 34218,
+   "licence": "Apache-2.0"
+  },
+  "supermemoryai/supermemory": {
+   "repo": "supermemoryai/supermemory",
+   "pushed": "2026-12-27",
+   "archived": false,
+   "stars": 32327,
+   "licence": "MIT"
+  },
+  "volcengine/OpenViking": {
+   "repo": "volcengine/OpenViking",
+   "pushed": "2026-12-27",
+   "archived": false,
+   "stars": 44152,
+   "licence": "AGPL-3.0"
+  },
+  "Tencent/WeKnora": {
+   "repo": "Tencent/WeKnora",
+   "pushed": "2026-12-27",
+   "archived": false,
+   "stars": 40102,
+   "licence": "NOASSERTION"
+  },
+  "DeusData/codebase-memory-mcp": {
+   "repo": "DeusData/codebase-memory-mcp",
+   "pushed": "2026-12-27",
+   "archived": false,
+   "stars": 50406,
+   "licence": "MIT"
+  },
+  "zilliztech/claude-context": {
+   "repo": "zilliztech/claude-context",
+   "pushed": "2026-11-24",
+   "archived": false,
+   "stars": 12799,
+   "licence": "MIT"
+  },
+  "alibaba/page-agent": {
+   "repo": "alibaba/page-agent",
+   "pushed": "2026-12-23",
+   "archived": false,
+   "stars": 29819,
+   "licence": "MIT"
+  },
+  "eze-is/web-access": {
+   "repo": "eze-is/web-access",
+   "pushed": "2026-10-14",
+   "archived": false,
+   "stars": 9578,
+   "licence": ""
+  },
+  "trycua/cua": {
+   "repo": "trycua/cua",
+   "pushed": "2026-12-27",
+   "archived": false,
+   "stars": 37210,
+   "licence": "MIT"
+  },
+  "mvanhorn/last30days-skill": {
+   "repo": "mvanhorn/last30days-skill",
+   "pushed": "2026-12-27",
+   "archived": false,
+   "stars": 88050,
+   "licence": "MIT"
+  },
+  "Panniantong/Agent-Reach": {
+   "repo": "Panniantong/Agent-Reach",
+   "pushed": "2026-12-24",
+   "archived": false,
+   "stars": 126193,
+   "licence": "MIT"
+  },
+  "LearningCircuit/local-deep-research": {
+   "repo": "LearningCircuit/local-deep-research",
+   "pushed": "2026-12-27",
+   "archived": false,
+   "stars": 9899,
+   "licence": "MIT"
+  },
+  "addyosmani/agent-skills": {
+   "repo": "addyosmani/agent-skills",
+   "pushed": "2026-12-23",
+   "archived": false,
+   "stars": 126973,
+   "licence": "MIT"
+  },
+  "mattpocock/skills": {
+   "repo": "mattpocock/skills",
+   "pushed": "2026-12-27",
+   "archived": false,
+   "stars": 358430,
+   "licence": "MIT"
+  },
+  "blader/humanizer": {
+   "repo": "blader/humanizer",
+   "pushed": "2026-12-24",
+   "archived": false,
+   "stars": 84898,
+   "licence": "MIT"
+  },
+  "cathrynlavery/diagram-design": {
+   "repo": "cathrynlavery/diagram-design",
+   "pushed": "2026-12-26",
+   "archived": false,
+   "stars": 84306,
+   "licence": "MIT"
+  },
+  "kangarooking/cangjie-skill": {
+   "repo": "kangarooking/cangjie-skill",
+   "pushed": "2026-12-20",
+   "archived": false,
+   "stars": 13979,
+   "licence": "MIT"
+  },
+  "NVIDIA/SkillSpector": {
+   "repo": "NVIDIA/SkillSpector",
+   "pushed": "2026-12-18",
+   "archived": false,
+   "stars": 30828,
+   "licence": "Apache-2.0"
+  },
+  "microsoft/markitdown": {
+   "repo": "microsoft/markitdown",
+   "pushed": "2026-12-14",
+   "archived": false,
+   "stars": 204776,
+   "licence": "MIT"
+  },
+  "iOfficeAI/OfficeCLI": {
+   "repo": "iOfficeAI/OfficeCLI",
+   "pushed": "2026-12-26",
+   "archived": false,
+   "stars": 34356,
+   "licence": "Apache-2.0"
+  },
+  "Zackriya-Solutions/meetily": {
+   "repo": "Zackriya-Solutions/meetily",
+   "pushed": "2026-12-25",
+   "archived": false,
+   "stars": 33771,
+   "licence": "MIT"
+  },
+  "OpenMontageInc/OpenMontage": {
+   "repo": "OpenMontageInc/OpenMontage",
+   "pushed": "2026-12-24",
+   "archived": false,
+   "stars": 91385,
+   "licence": "AGPL-3.0"
+  },
+  "heygen-com/hyperframes": {
+   "repo": "heygen-com/hyperframes",
+   "pushed": "2026-12-27",
+   "archived": false,
+   "stars": 114836,
+   "licence": "Apache-2.0"
+  },
+  "OpenCut-app/OpenCut": {
+   "repo": "OpenCut-app/OpenCut",
+   "pushed": "2026-09-24",
+   "archived": false,
+   "stars": 101190,
+   "licence": "MIT"
+  },
+  "jamiepine/voicebox": {
+   "repo": "jamiepine/voicebox",
+   "pushed": "2026-12-16",
+   "archived": false,
+   "stars": 63861,
+   "licence": "MIT"
+  },
+  "bradautomates/claude-video": {
+   "repo": "bradautomates/claude-video",
+   "pushed": "2026-09-25",
+   "archived": false,
+   "stars": 24524,
+   "licence": "MIT"
+  },
+  "HKUDS/DeepTutor": {
+   "repo": "HKUDS/DeepTutor",
+   "pushed": "2026-12-26",
+   "archived": false,
+   "stars": 69449,
+   "licence": "Apache-2.0"
+  },
+  "THU-MAIC/OpenMAIC": {
+   "repo": "THU-MAIC/OpenMAIC",
+   "pushed": "2026-12-27",
+   "archived": false,
+   "stars": 49426,
+   "licence": "MIT"
+  },
+  "unslothai/unsloth": {
+   "repo": "unslothai/unsloth",
+   "pushed": "2026-12-27",
+   "archived": false,
+   "stars": 85423,
+   "licence": "Apache-2.0"
+  }
+ }
+}

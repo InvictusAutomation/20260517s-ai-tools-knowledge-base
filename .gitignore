@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+.env*
+.DS_Store
+.ruff_cache/
+# 自己的试用记录可能带工作内容，只留在本机
+/trials.csv

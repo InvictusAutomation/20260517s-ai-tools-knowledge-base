@@ -1,0 +1,41 @@
+name,repo,use,what,seen
+Pi,earendil-works/pi,写代码,终端里的编程 agent，也能拿来搭自己的 agent,2026-08
+goose,aaif-goose/goose,写代码,能安装、运行、测试的通用 agent,2026-06
+oh-my-pi,can1357/oh-my-pi,写代码,接上编辑器能力的终端编程 agent,2026-06
+Kimi Code,MoonshotAI/kimi-code,写代码,月之暗面的编程命令行,2026-08
+CodeWhale,codewhale-hq/Codewhale,写代码,原名 DeepSeek-TUI 的终端客户端,2026-05
+Orca,stablyai/orca,多个 AI 一起干,用自己的订阅同时开多个编程 agent,2026-07
+herdr,herdrdev/herdr,多个 AI 一起干,在终端里同时管理多个 agent,2026-07
+worktrunk,max-sixty/worktrunk,多个 AI 一起干,给每个 agent 一份独立的代码目录,2026-09
+sandcastle,mattpocock/sandcastle,多个 AI 一起干,用 TypeScript 在沙箱里编排编程 agent,2026-05
+swarm-forge,unclebob/swarm-forge,多个 AI 一起干,协调几个 agent 的小工具,2026-08
+DeerFlow,bytedance/deer-flow,多个 AI 一起干,能做长任务的研究和编码 agent,2026-06
+cognee,topoteretes/cognee,记忆和知识库,给 agent 用的长期记忆,2026-06
+supermemory,supermemoryai/supermemory,记忆和知识库,记忆引擎加应用，可以全在本机跑,2026-06
+OpenViking,volcengine/OpenViking,记忆和知识库,把记忆、资料和 skill 放在一处,2026-08
+WeKnora,Tencent/WeKnora,记忆和知识库,把文档变成能提问的知识库,2026-09
+codebase-memory-mcp,DeusData/codebase-memory-mcp,看懂代码,把代码和文档连成图，供 agent 查,2026-06
+claude-context,zilliztech/claude-context,看懂代码,给编程 agent 用的代码搜索,2026-05
+page-agent,alibaba/page-agent,控制浏览器,写在网页里的操作助手,2026-06
+web-access,eze-is/web-access,控制浏览器,让本机 agent 用你的浏览器上网,2026-05
+cua,trycua/cua,控制浏览器,让 agent 操作整台电脑，带沙箱和测评,2026-09
+last30days,mvanhorn/last30days-skill,找资料,搜最近 30 天各社区在聊什么,2026-06
+Agent-Reach,Panniantong/Agent-Reach,找资料,让 agent 读社交平台和视频网站,2026-06
+local-deep-research,LearningCircuit/local-deep-research,找资料,在本机做深度研究,2026-05
+agent-skills,addyosmani/agent-skills,现成的 skill,工程类 skill,2026-05
+skills,mattpocock/skills,现成的 skill,工程类 skill,2026-05
+humanizer,blader/humanizer,现成的 skill,去掉文字里的 AI 腔,2026-09
+diagram-design,cathrynlavery/diagram-design,现成的 skill,画说明图,2026-09
+cangjie-skill,kangarooking/cangjie-skill,现成的 skill,把书和视频提炼成 skill,2026-08
+SkillSpector,NVIDIA/SkillSpector,现成的 skill,装 skill 之前先扫一遍有没有问题,2026-06
+MarkItDown,microsoft/markitdown,处理文件,把 Office 和 PDF 转成 Markdown,2026-06
+OfficeCLI,iOfficeAI/OfficeCLI,处理文件,让 agent 读写 Word、Excel、PPT,2026-07
+Meetily,Zackriya-Solutions/meetily,处理文件,在本机转写会议,2026-07
+OpenMontage,OpenMontageInc/OpenMontage,做视频和声音,让 agent 做整条视频,2026-06
+HyperFrames,heygen-com/hyperframes,做视频和声音,让 agent 剪辑和生成视频,2026-05
+OpenCut,OpenCut-app/OpenCut,做视频和声音,开源剪辑软件,2026-07
+Voicebox,jamiepine/voicebox,做视频和声音,本机语音克隆和听写,2026-06
+claude-video,bradautomates/claude-video,做视频和声音,让 Claude 看视频,2026-07
+DeepTutor,HKUDS/DeepTutor,学习,一对一辅导,2026-08
+OpenMAIC,THU-MAIC/OpenMAIC,学习,几个 AI 角色一起上课,2026-09
+Unsloth,unslothai/unsloth,在本机跑模型,运行和训练开源模型,2026-08
