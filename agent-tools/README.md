@@ -105,7 +105,7 @@ Leader (capi) → 任务拆解
 | 工具 | 描述 | 来源 |
 |------|------|------|
 | **DESIGN.md** | 设计规范格式规范 | Google Labs |
-| **page-agent** | 页面 GUI Agent | 阿里巴巴 |
+| [**page-agent**](page-agent.md) | 页面 GUI Agent | 阿里巴巴 |
 | **deer-flow** | 开源长周期 SuperAgent | 字节跳动 |
 | **agent-toolkit-for-aws** | AWS MCP 服务器 | AWS 官方 |
 
@@ -341,7 +341,7 @@ Leader (capi) → 任务拆解
 
 | 工具 | 描述 | 特点 |
 |------|------|------|
-| **page-agent** | 页面 GUI Agent | 阿里巴巴出品, JavaScript 纯前端 GUI Agent |
+| [**page-agent**](page-agent.md) | 页面 GUI Agent | 阿里巴巴出品, JavaScript 纯前端 GUI Agent |
 
 ### SEO
 
@@ -374,7 +374,7 @@ Leader (capi) → 任务拆解
 | **herdr** | 终端 Agent 复用器 | 多 Agent 复用，终端交互 |
 | **orca** | 多 Agent 桌面 ADE | 并行 Agent 运行，支持订阅 |
 | **strix** | 开源渗透测试工具 | AI 驱动的漏洞发现与修复 |
-| **page-agent** | 页面 GUI Agent | 阿里巴巴出品，纯前端 JavaScript GUI Agent |
+| [**page-agent**](page-agent.md) | 页面 GUI Agent | 阿里巴巴出品，纯前端 JavaScript GUI Agent |
 
 ### 安全与测试
 
